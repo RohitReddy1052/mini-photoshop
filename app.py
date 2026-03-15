@@ -56,3 +56,10 @@ if uploaded_file is not None:
     st.divider()
     st.subheader("Edited Image ✨")
     st.image(edited_image, use_container_width=True)
+
+# --- FOOTER ---
+st.markdown("---") # This draws a clean line across the screen
+st.markdown(
+    "<p style='text-align: center; color: grey; font-size: 16px;'>Created by Rohit Reddy🚀</p>", 
+    unsafe_allow_html=True
+)
